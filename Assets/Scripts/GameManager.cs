@@ -11,6 +11,7 @@ public class GameManager : MonoBehaviour
     public int Vidas { get; private set; }
     public int Zanahorias { get; private set; }
     public int ZanahoriasMeta => zanahoriasMeta;
+    public bool NivelCompleto { get; private set; }
     public bool EsInvulnerable => Time.time < finInvulnerable;
 
     float finInvulnerable;
@@ -18,8 +19,10 @@ public class GameManager : MonoBehaviour
     void Awake()
     {
         Instancia = this;
+        Time.timeScale = 1f;
         Vidas = vidasMax;
         Zanahorias = 0;
+        NivelCompleto = false;
     }
 
     public void SumarZanahoria()
@@ -36,10 +39,17 @@ public class GameManager : MonoBehaviour
 
     public void PerderVida(int cantidad = 1)
     {
-        if (EsInvulnerable || Vidas <= 0) return;
+        if (EsInvulnerable || Vidas <= 0 || NivelCompleto) return;
         Vidas = Mathf.Max(0, Vidas - cantidad);
         finInvulnerable = Time.time + tiempoInvulnerable;
         Debug.Log($"Vidas: {Vidas}/{vidasMax}");
         if (Vidas <= 0) Debug.Log("GAME OVER");
+    }
+
+    public void CompletarNivel()
+    {
+        if (NivelCompleto || Vidas <= 0) return;
+        NivelCompleto = true;
+        Debug.Log($"NIVEL COMPLETADO | Zanahorias {Zanahorias}/{zanahoriasMeta} | Vidas {Vidas}");
     }
 }
