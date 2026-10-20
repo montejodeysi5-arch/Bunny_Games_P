@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 238937672}
   - component: {fileID: 238937671}
   - component: {fileID: 238937670}
+  - component: {fileID: 238937673}
   m_Layer: 0
   m_Name: Bunny
   m_TagString: Player
@@ -227,6 +228,25 @@ Transform:
   - {fileID: 2048832874}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &238937673
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 238937669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27a83b0e9cee7a8499afe5b4cd80313c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  velocidadCaminar: 5
+  velocidadCorrer: 8
+  fuerzaSalto: 12
+  pies: {fileID: 1153456399}
+  capaSuelo:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -480,7 +500,7 @@ GameObject:
   - component: {fileID: 739550843}
   - component: {fileID: 739550842}
   m_Layer: 6
-  m_Name: Square (1)
+  m_Name: box
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -650,7 +670,7 @@ GameObject:
   - component: {fileID: 1299870322}
   - component: {fileID: 1299870321}
   m_Layer: 6
-  m_Name: Square
+  m_Name: ground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
