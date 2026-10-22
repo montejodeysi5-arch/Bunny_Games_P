@@ -25,6 +25,7 @@ public class Zorro : MonoBehaviour
 
     Rigidbody2D cuerpo;
     Collider2D col;
+    SpriteRenderer sprite;
     Transform jugador;
     Vector3 posInicial;
     float xInicial;
@@ -35,6 +36,7 @@ public class Zorro : MonoBehaviour
     {
         cuerpo = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
+        sprite = GetComponent<SpriteRenderer>();
         posInicial = transform.position;
         xInicial = transform.position.x;
     }
@@ -122,7 +124,7 @@ public class Zorro : MonoBehaviour
             if (hoyoAdelante || muroAdelante) direccion = -direccion;
             vx = direccion * velocidadPatrulla;
         }
-
+        sprite.flipX = direccion < 0;
         cuerpo.linearVelocity = new Vector2(vx, vy);
     }
 

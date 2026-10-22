@@ -9,6 +9,8 @@ public class PlayerController : MonoBehaviour
     [SerializeField] Transform pies;
     [SerializeField] LayerMask capaSuelo;
 
+    [SerializeField] SpriteRenderer visual;
+
     Rigidbody2D cuerpo;
     InputAction mover, correr, saltar;
     float entradaX;
@@ -26,6 +28,11 @@ public class PlayerController : MonoBehaviour
     {
         entradaX = mover.ReadValue<Vector2>().x;
         if (saltar.WasPressedThisFrame()) quiereSaltar = true;
+        if (visual != null)
+        {
+            if (entradaX > 0.01f) visual.flipX = false;
+            else if (entradaX < -0.01f) visual.flipX = true;
+        }
     }
 
     void FixedUpdate()
