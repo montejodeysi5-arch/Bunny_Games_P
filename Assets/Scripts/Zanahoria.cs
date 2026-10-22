@@ -11,9 +11,15 @@ public class Zanahoria : MonoBehaviour
         if (!otro.CompareTag("Player")) return;
 
         if (tipo == TipoZanahoria.Normal)
+        {
             GameManager.Instancia.SumarZanahoria();
+            if (AudioManager.Instancia != null) AudioManager.Instancia.Zanahoria();
+        }
         else
+        {
             GameManager.Instancia.SumarVida();
+            if (AudioManager.Instancia != null) AudioManager.Instancia.Dorada();
+        }
 
         Destroy(gameObject);
     }

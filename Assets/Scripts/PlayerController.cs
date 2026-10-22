@@ -44,7 +44,11 @@ public class PlayerController : MonoBehaviour
         bool enSuelo = Physics2D.OverlapCircle(
             pies.position, 0.1f, capaSuelo);
 
-        if (quiereSaltar && enSuelo) v.y = fuerzaSalto;
+        if (quiereSaltar && enSuelo)
+            {
+                v.y = fuerzaSalto;
+                if (AudioManager.Instancia != null) AudioManager.Instancia.Salto();
+            }
 
         cuerpo.linearVelocity = v;
         quiereSaltar = false;

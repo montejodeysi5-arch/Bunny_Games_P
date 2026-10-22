@@ -43,6 +43,11 @@ public class GameManager : MonoBehaviour
         Vidas = Mathf.Max(0, Vidas - cantidad);
         finInvulnerable = Time.time + tiempoInvulnerable;
         Debug.Log($"Vidas: {Vidas}/{vidasMax}");
+        if (AudioManager.Instancia != null)
+        {
+            if (Vidas <= 0) AudioManager.Instancia.GameOver();
+            else AudioManager.Instancia.Dano();
+        }
         if (Vidas <= 0) Debug.Log("GAME OVER");
     }
 
@@ -50,6 +55,7 @@ public class GameManager : MonoBehaviour
     {
         if (NivelCompleto || Vidas <= 0) return;
         NivelCompleto = true;
+        if (AudioManager.Instancia != null) AudioManager.Instancia.Victoria();
         Debug.Log($"NIVEL COMPLETADO | Zanahorias {Zanahorias}/{zanahoriasMeta} | Vidas {Vidas}");
     }
 }
