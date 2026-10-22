@@ -41,6 +41,21 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Fondo
+    uniqueID: 1366851467
+    locked: 0
+  - name: Decoracion
+    uniqueID: 956104989
+    locked: 0
+  - name: Escenario
+    uniqueID: 2125796015
+    locked: 0
+  - name: Items
+    uniqueID: 1610997387
+    locked: 0
+  - name: Personajes
+    uniqueID: 3215603507
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
