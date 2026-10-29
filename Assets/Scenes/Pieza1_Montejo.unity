@@ -677,6 +677,7 @@ GameObject:
   - component: {fileID: 238937671}
   - component: {fileID: 238937670}
   - component: {fileID: 238937673}
+  - component: {fileID: 238937674}
   m_Layer: 0
   m_Name: Bunny
   m_TagString: Player
@@ -794,6 +795,32 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   visual: {fileID: 2048832875}
+--- !u!114 &238937674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 238937669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cd4f4f7b9e3fb14fb92ca47389897b9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimadorSprites
+  visual: {fileID: 2048832875}
+  cuerpo: {fileID: 238937671}
+  quieto:
+  - {fileID: 850230568512760818, guid: e8cf20e73d58c2d4291b381a4270b057, type: 3}
+  - {fileID: -1892869740890654646, guid: 1e033c0e1c41eea4b96d6f25381ad752, type: 3}
+  correr:
+  - {fileID: 7093842747010924138, guid: f7e025fb77267254ca378f172b3c06e0, type: 3}
+  - {fileID: -5067345988217827916, guid: 6acbc43adab910e4e85997c9b06f20d9, type: 3}
+  - {fileID: -1494122509048446427, guid: 20ce2d986318ce0419ade95b7be85bd1, type: 3}
+  - {fileID: -2597399908717220592, guid: 39ce247d063b7bc49b4315cd0bd73fc3, type: 3}
+  salto: {fileID: -6907986483406678435, guid: b5b7554aee4d7a341b2760229afd9ab4, type: 3}
+  caida: {fileID: -5487560934573108143, guid: e610e2bebc4aa6c4dbc318a7650a26e9, type: 3}
+  cuadrosQuieto: 3
+  cuadrosCorrer: 10
 --- !u!1 &282739925
 GameObject:
   m_ObjectHideFlags: 0
@@ -949,6 +976,7 @@ GameObject:
   - component: {fileID: 317604016}
   - component: {fileID: 317604015}
   - component: {fileID: 317604017}
+  - component: {fileID: 317604018}
   m_Layer: 0
   m_Name: Zorro
   m_TagString: Untagged
@@ -1129,6 +1157,30 @@ MonoBehaviour:
     m_Bits: 64
   dano: 1
   depurar: 1
+--- !u!114 &317604018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 317604011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cd4f4f7b9e3fb14fb92ca47389897b9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimadorSprites
+  visual: {fileID: 317604012}
+  cuerpo: {fileID: 0}
+  quieto: []
+  correr:
+  - {fileID: 3030127957636293513, guid: 64c1f9ad975de33449f77353cc170109, type: 3}
+  - {fileID: -1655244449137175993, guid: d48dc7ac403265d44b160fc5cc25a332, type: 3}
+  - {fileID: -809096101969565042, guid: 581daa90fa3b3ab42a3aa25238477554, type: 3}
+  - {fileID: 1504098751933834981, guid: 35c88ac4cb3c7ce4ab9a93b757de62e6, type: 3}
+  salto: {fileID: 0}
+  caida: {fileID: 0}
+  cuadrosQuieto: 3
+  cuadrosCorrer: 8
 --- !u!1 &330131184 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1180002427799775565, guid: 67f96ffc994de7d4b969b6062a7a30b8, type: 3}
@@ -2003,7 +2055,11 @@ MonoBehaviour:
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: -2
+          rid: 7461301804098912367
+    - rid: 7461301804098912367
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
