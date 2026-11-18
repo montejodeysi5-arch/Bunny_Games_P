@@ -795,6 +795,11 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   visual: {fileID: 2048832875}
+  vidasMaximas: 3
+  puntoInicio: {fileID: 0}
+  alturaMuerte: -10
+  corazones: []
+  textoGameOver: {fileID: 0}
 --- !u!114 &238937674
 MonoBehaviour:
   m_ObjectHideFlags: 0
