@@ -6,7 +6,6 @@ public class MusicManager : MonoBehaviour
 
     void Awake()
     {
-        // Si ya existe un MusicManager, lo destruimos
         if (Instancia != null)
         {
             Destroy(gameObject);
@@ -14,7 +13,5 @@ public class MusicManager : MonoBehaviour
         }
 
         Instancia = this;
-        // ¡ELIMINAMOS DontDestroyOnLoad! 
-        // Así, al cambiar de escena, este MusicManager se destruye y la música del menú se detiene.
     }
 }
