@@ -2839,6 +2839,7 @@ GameObject:
   - component: {fileID: 773376635}
   - component: {fileID: 773376634}
   - component: {fileID: 773376633}
+  - component: {fileID: 773376637}
   m_Layer: 0
   m_Name: Meta
   m_TagString: Untagged
@@ -2979,6 +2980,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &773376637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 773376632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97fe0f7841b381449b4807481940cf99, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PortalNivel
+  nombreSiguienteEscena: Pieza3_Montejo
 --- !u!4 &779433001 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9004667128062874918, guid: 67f96ffc994de7d4b969b6062a7a30b8, type: 3}
@@ -3352,6 +3366,7 @@ MonoBehaviour:
   musicaMenu: {fileID: 8300000, guid: b3b8bcb7350cd57499a94599519bf7c6, type: 3}
   musicaHuerto: {fileID: 8300000, guid: b3b8bcb7350cd57499a94599519bf7c6, type: 3}
   musicaCueva: {fileID: 8300000, guid: 41fa22e453f950c4db9b152b08599f1a, type: 3}
+  musicaBosque: {fileID: 0}
   fuenteEfectos: {fileID: 828169966}
   salto: {fileID: 8300000, guid: 7fd7f39650f05294ca11677dfa921ad6, type: 3}
   zanahoria: {fileID: 8300000, guid: 4c5d8f420fbc76e45abf4dbb71f1c630, type: 3}

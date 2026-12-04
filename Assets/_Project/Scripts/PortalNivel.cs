@@ -9,21 +9,26 @@ public class PortalNivel : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            // Le decimos al GameManager que completamos el nivel
+            // 1. Le decimos al GameManager que completamos el nivel
             if (GameManager.Instancia != null)
             {
                 GameManager.Instancia.CompletarNivel();
             }
             
-            // Hacemos la espera de 3 segundos y cargamos la siguiente escena
+            // 2. Iniciamos la espera y el cambio de escena
             StartCoroutine(EsperarYCambiarNivel());
         }
     }
 
     private System.Collections.IEnumerator EsperarYCambiarNivel()
     {
+        // Pausamos el juego mientras se muestra el panel de "Nivel Completado"
         Time.timeScale = 0f; 
-        yield return new WaitForSecondsRealtime(3f); // Espera 3 segundos
+        
+        // Esperamos 3 segundos (usando tiempo real, porque el juego está pausado)
+        yield return new WaitForSecondsRealtime(3f); 
+        
+        // Quitamos la pausa y cargamos la siguiente escena
         Time.timeScale = 1f;
         SceneManager.LoadScene(nombreSiguienteEscena);
     }
