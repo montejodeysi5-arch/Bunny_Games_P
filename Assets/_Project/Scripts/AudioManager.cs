@@ -1,9 +1,17 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager Instancia;
 
+    [Header("Música de Fondo")]
+    [SerializeField] AudioSource fuenteMusica;
+    [SerializeField] AudioClip musicaMenu;
+    [SerializeField] AudioClip musicaHuerto;
+    [SerializeField] AudioClip musicaCueva;
+
+    [Header("Efectos de Sonido")]
     [SerializeField] AudioSource fuenteEfectos;
     [SerializeField] AudioClip salto;
     [SerializeField] AudioClip zanahoria;
@@ -14,7 +22,41 @@ public class AudioManager : MonoBehaviour
 
     void Awake()
     {
+        if (Instancia != null)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         Instancia = this;
+        DontDestroyOnLoad(gameObject);
+    }
+
+    void Start()
+    {
+        // Esperamos un frame para asegurarnos de que todo esté inicializado
+        SceneManager.sceneLoaded += AlCargarEscena;
+        
+        // Forzamos la carga de la música del menú al iniciar
+        AlCargarEscena(SceneManager.GetActiveScene(), LoadSceneMode.Single);
+    }
+
+    void AlCargarEscena(Scene escena, LoadSceneMode modo)
+    {
+        // Si por alguna razón la fuente de música no está asignada, no hacemos nada
+        if (fuenteMusica == null) return;
+
+        AudioClip clipACargar = null;
+
+        if (escena.name == "00_MainMenu") clipACargar = musicaMenu;
+        else if (escena.name == "Pieza1_Montejo") clipACargar = musicaHuerto;
+        else if (escena.name == "Pieza2_Montejo") clipACargar = musicaCueva;
+
+        if (clipACargar != null && fuenteMusica.clip != clipACargar)
+        {
+            fuenteMusica.clip = clipACargar;
+            fuenteMusica.Play();
+        }
     }
 
     public void Salto()      { Tocar(salto); }
