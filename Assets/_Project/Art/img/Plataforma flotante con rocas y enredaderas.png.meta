@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: a9d69e37cc231414eb40012c0676b430
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -79022196077970003
+    second: Plataforma flotante con rocas y enredaderas_0
+  - first:
+      213: -4784261067737361050
+    second: Plataforma flotante con rocas y enredaderas_1
+  - first:
+      213: -865037151675526735
+    second: Plataforma flotante con rocas y enredaderas_2
+  - first:
+      213: 6072269691884657463
+    second: Plataforma flotante con rocas y enredaderas_3
+  - first:
+      213: 3010238646962607803
+    second: Plataforma flotante con rocas y enredaderas_4
+  - first:
+      213: -1229593869849674475
+    second: Plataforma flotante con rocas y enredaderas_5
+  - first:
+      213: 6575038937996959167
+    second: Plataforma flotante con rocas y enredaderas_6
+  - first:
+      213: 3666603883521648673
+    second: Plataforma flotante con rocas y enredaderas_7
+  - first:
+      213: -66859617342565518
+    second: Plataforma flotante con rocas y enredaderas_8
+  - first:
+      213: 8994726763051602397
+    second: Plataforma flotante con rocas y enredaderas_9
+  - first:
+      213: 2594566047938779898
+    second: Plataforma flotante con rocas y enredaderas_10
+  - first:
+      213: -5144202474488118663
+    second: Plataforma flotante con rocas y enredaderas_11
+  - first:
+      213: -6918090936817577247
+    second: Plataforma flotante con rocas y enredaderas_12
+  - first:
+      213: -3926478949543579245
+    second: Plataforma flotante con rocas y enredaderas_13
+  - first:
+      213: 1507737481770412802
+    second: Plataforma flotante con rocas y enredaderas_14
+  - first:
+      213: 2828729672304031622
+    second: Plataforma flotante con rocas y enredaderas_15
+  - first:
+      213: 1991696604928780766
+    second: Plataforma flotante con rocas y enredaderas_16
+  - first:
+      213: -38832369673799473
+    second: Plataforma flotante con rocas y enredaderas_17
+  - first:
+      213: 6460234383923309
+    second: Plataforma flotante con rocas y enredaderas_18
+  - first:
+      213: -153973779332826737
+    second: Plataforma flotante con rocas y enredaderas_19
+  - first:
+      213: -8383064563498041239
+    second: Plataforma flotante con rocas y enredaderas_20
+  - first:
+      213: -5630234901178339560
+    second: Plataforma flotante con rocas y enredaderas_21
+  - first:
+      213: 5289821058070306104
+    second: Plataforma flotante con rocas y enredaderas_22
+  - first:
+      213: 6274701572387120414
+    second: Plataforma flotante con rocas y enredaderas_23
+  - first:
+      213: 470070035508408689
+    second: Plataforma flotante con rocas y enredaderas_24
+  - first:
+      213: 8566807319701172735
+    second: Plataforma flotante con rocas y enredaderas_25
+  - first:
+      213: -783128684588987040
+    second: Plataforma flotante con rocas y enredaderas_26
+  - first:
+      213: 5723684814717445165
+    second: Plataforma flotante con rocas y enredaderas_27
+  - first:
+      213: 1649423814016695287
+    second: Plataforma flotante con rocas y enredaderas_28
+  - first:
+      213: -5431508578717977107
+    second: Plataforma flotante con rocas y enredaderas_29
+  - first:
+      213: 9139838206790691448
+    second: Plataforma flotante con rocas y enredaderas_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 25
+        width: 1713
+        height: 824
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadb6693bb147eef0800000000000000
+      internalID: -79022196077970003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_1
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 795
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66598c038e3ea9db0800000000000000
+      internalID: -4784261067737361050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_2
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 749
+        width: 98
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b15dd03b45cef3f0800000000000000
+      internalID: -865037151675526735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_3
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 759
+        width: 215
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bd72dcc19054450800000000000000
+      internalID: 6072269691884657463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_4
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 745
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6db59b91486c920800000000000000
+      internalID: 3010238646962607803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_5
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 775
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dbc99d3ea9feee0800000000000000
+      internalID: -1229593869849674475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_6
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 757
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd9babf31b3f3b50800000000000000
+      internalID: 6575038937996959167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_7
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 765
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12820693ec462e230800000000000000
+      internalID: 3666603883521648673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_8
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 723
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2735a724887721ff0800000000000000
+      internalID: -66859617342565518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_9
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 761
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1d36bb550b3dc70800000000000000
+      internalID: 8994726763051602397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_10
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 746
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa1ea1f210c10420800000000000000
+      internalID: 2594566047938779898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_11
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 717
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9724377ca1f1c98b0800000000000000
+      internalID: -5144202474488118663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_12
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 759
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2932352f00eff90800000000000000
+      internalID: -6918090936817577247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_13
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 725
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391f762e2385289c0800000000000000
+      internalID: -3926478949543579245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_14
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 731
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ba777504f8ce410800000000000000
+      internalID: 1507737481770412802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_15
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 737
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687f94356aaa14720800000000000000
+      internalID: 2828729672304031622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_16
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 735
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9a12d728de3ab10800000000000000
+      internalID: 1991696604928780766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_17
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 730
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc87ecf5a2a067ff0800000000000000
+      internalID: -38832369673799473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_18
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 717
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d689e978c83f61000800000000000000
+      internalID: 6460234383923309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_19
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 711
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89742ad9a9fcddf0800000000000000
+      internalID: -153973779332826737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_20
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 716
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960c883e13f59ab80800000000000000
+      internalID: -8383064563498041239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_21
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 712
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f224900336dd1b0800000000000000
+      internalID: -5630234901178339560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_22
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 711
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d59a3c938396940800000000000000
+      internalID: 5289821058070306104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_23
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 338
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1528b5d5d7341750800000000000000
+      internalID: 6274701572387120414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_24
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 331
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171b80ee436068600800000000000000
+      internalID: 470070035508408689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_25
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 201
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1310e4ed963e670800000000000000
+      internalID: 8566807319701172735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_26
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 88
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d87ad4c94c125f0800000000000000
+      internalID: -783128684588987040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_27
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 108
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24e78b730d9e6f40800000000000000
+      internalID: 5723684814717445165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_28
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 116
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbf886483ee3e610800000000000000
+      internalID: 1649423814016695287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_29
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 80
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5370b99b76f94b0800000000000000
+      internalID: -5431508578717977107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma flotante con rocas y enredaderas_30
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 82
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a6d449c6a37de70800000000000000
+      internalID: 9139838206790691448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Plataforma flotante con rocas y enredaderas_0: -79022196077970003
+      Plataforma flotante con rocas y enredaderas_1: -4784261067737361050
+      Plataforma flotante con rocas y enredaderas_10: 2594566047938779898
+      Plataforma flotante con rocas y enredaderas_11: -5144202474488118663
+      Plataforma flotante con rocas y enredaderas_12: -6918090936817577247
+      Plataforma flotante con rocas y enredaderas_13: -3926478949543579245
+      Plataforma flotante con rocas y enredaderas_14: 1507737481770412802
+      Plataforma flotante con rocas y enredaderas_15: 2828729672304031622
+      Plataforma flotante con rocas y enredaderas_16: 1991696604928780766
+      Plataforma flotante con rocas y enredaderas_17: -38832369673799473
+      Plataforma flotante con rocas y enredaderas_18: 6460234383923309
+      Plataforma flotante con rocas y enredaderas_19: -153973779332826737
+      Plataforma flotante con rocas y enredaderas_2: -865037151675526735
+      Plataforma flotante con rocas y enredaderas_20: -8383064563498041239
+      Plataforma flotante con rocas y enredaderas_21: -5630234901178339560
+      Plataforma flotante con rocas y enredaderas_22: 5289821058070306104
+      Plataforma flotante con rocas y enredaderas_23: 6274701572387120414
+      Plataforma flotante con rocas y enredaderas_24: 470070035508408689
+      Plataforma flotante con rocas y enredaderas_25: 8566807319701172735
+      Plataforma flotante con rocas y enredaderas_26: -783128684588987040
+      Plataforma flotante con rocas y enredaderas_27: 5723684814717445165
+      Plataforma flotante con rocas y enredaderas_28: 1649423814016695287
+      Plataforma flotante con rocas y enredaderas_29: -5431508578717977107
+      Plataforma flotante con rocas y enredaderas_3: 6072269691884657463
+      Plataforma flotante con rocas y enredaderas_30: 9139838206790691448
+      Plataforma flotante con rocas y enredaderas_4: 3010238646962607803
+      Plataforma flotante con rocas y enredaderas_5: -1229593869849674475
+      Plataforma flotante con rocas y enredaderas_6: 6575038937996959167
+      Plataforma flotante con rocas y enredaderas_7: 3666603883521648673
+      Plataforma flotante con rocas y enredaderas_8: -66859617342565518
+      Plataforma flotante con rocas y enredaderas_9: 8994726763051602397
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
