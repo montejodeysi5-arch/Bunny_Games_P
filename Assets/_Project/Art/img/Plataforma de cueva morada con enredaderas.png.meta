@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: e3061f2b5bfec6c40a15c5a0974a1eb2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7444829396046612248
+    second: Plataforma de cueva morada con enredaderas_0
+  - first:
+      213: -7213227785521750049
+    second: Plataforma de cueva morada con enredaderas_1
+  - first:
+      213: -5547484524113614770
+    second: Plataforma de cueva morada con enredaderas_2
+  - first:
+      213: 8731112942195424029
+    second: Plataforma de cueva morada con enredaderas_3
+  - first:
+      213: 4637871873078505789
+    second: Plataforma de cueva morada con enredaderas_4
+  - first:
+      213: 7711224572708788407
+    second: Plataforma de cueva morada con enredaderas_5
+  - first:
+      213: 1524066369633635149
+    second: Plataforma de cueva morada con enredaderas_6
+  - first:
+      213: -2546417183024774943
+    second: Plataforma de cueva morada con enredaderas_7
+  - first:
+      213: -3900026306239310635
+    second: Plataforma de cueva morada con enredaderas_8
+  - first:
+      213: 7633109335472382132
+    second: Plataforma de cueva morada con enredaderas_9
+  - first:
+      213: 4284539952321703612
+    second: Plataforma de cueva morada con enredaderas_10
+  - first:
+      213: -1282969150737424212
+    second: Plataforma de cueva morada con enredaderas_11
+  - first:
+      213: 1209626112198970085
+    second: Plataforma de cueva morada con enredaderas_12
+  - first:
+      213: -8974495864951639819
+    second: Plataforma de cueva morada con enredaderas_13
+  - first:
+      213: 2730815740270501748
+    second: Plataforma de cueva morada con enredaderas_14
+  - first:
+      213: -8449607685633553274
+    second: Plataforma de cueva morada con enredaderas_15
+  - first:
+      213: -2463024409920998380
+    second: Plataforma de cueva morada con enredaderas_16
+  - first:
+      213: 6721053909423472610
+    second: Plataforma de cueva morada con enredaderas_17
+  - first:
+      213: 2919727051837043714
+    second: Plataforma de cueva morada con enredaderas_18
+  - first:
+      213: 1998582468205602436
+    second: Plataforma de cueva morada con enredaderas_19
+  - first:
+      213: -3941262707670663441
+    second: Plataforma de cueva morada con enredaderas_20
+  - first:
+      213: -420762149128846870
+    second: Plataforma de cueva morada con enredaderas_21
+  - first:
+      213: 2881498542304693718
+    second: Plataforma de cueva morada con enredaderas_22
+  - first:
+      213: -5509663777039871256
+    second: Plataforma de cueva morada con enredaderas_23
+  - first:
+      213: -5285577675123024743
+    second: Plataforma de cueva morada con enredaderas_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 16
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_0
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 1441
+        height: 861
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8178ebc24e8515760800000000000000
+      internalID: 7444829396046612248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_1
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 824
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf9fffdb8775eb90800000000000000
+      internalID: -7213227785521750049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_2
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 823
+        width: 57
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e482b3797306303b0800000000000000
+      internalID: -5547484524113614770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_3
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 822
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bbf5526f42b2970800000000000000
+      internalID: 8731112942195424029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_4
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 827
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31be9465e70d5040800000000000000
+      internalID: 4637871873078505789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_5
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 821
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8129f94e5c30b60800000000000000
+      internalID: 7711224572708788407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_6
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 816
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bc120d942962510800000000000000
+      internalID: 1524066369633635149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_7
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 765
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e08bd3401f49acd0800000000000000
+      internalID: -2546417183024774943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_8
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 730
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d45de9dcb250e9c0800000000000000
+      internalID: -3900026306239310635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_9
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 725
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0ac88af704ee960800000000000000
+      internalID: 7633109335472382132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_10
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 727
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbeaa1cd26eb57b30800000000000000
+      internalID: 4284539952321703612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_11
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 711
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0e288da5af13ee0800000000000000
+      internalID: -1282969150737424212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_12
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 731
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea08a84a8479c010800000000000000
+      internalID: 1209626112198970085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_13
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 711
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0785b4f8f247380800000000000000
+      internalID: -8974495864951639819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_14
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 717
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f5ed1827ec5e520800000000000000
+      internalID: 2730815740270501748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_15
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 692
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cc66ee396fcba80800000000000000
+      internalID: -8449607685633553274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_16
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 696
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414fa8d495491ddd0800000000000000
+      internalID: -2463024409920998380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_17
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 596
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efbf63cbeaf54d50800000000000000
+      internalID: 6721053909423472610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_18
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 106
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20478d5c844f48820800000000000000
+      internalID: 2919727051837043714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_19
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 96
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486e7b77a246cbb10800000000000000
+      internalID: 1998582468205602436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_20
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 128
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feebbc6f272dd49c0800000000000000
+      internalID: -3941262707670663441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_21
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 84
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1ce3efd07292af0800000000000000
+      internalID: -420762149128846870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_22
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 63
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd80ea48a32df720800000000000000
+      internalID: 2881498542304693718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 63
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e293b97cfdb983b0800000000000000
+      internalID: -5509663777039871256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de cueva morada con enredaderas_24
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 63
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c9e81db1bd5a6b0800000000000000
+      internalID: -5285577675123024743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Plataforma de cueva morada con enredaderas_0: 7444829396046612248
+      Plataforma de cueva morada con enredaderas_1: -7213227785521750049
+      Plataforma de cueva morada con enredaderas_10: 4284539952321703612
+      Plataforma de cueva morada con enredaderas_11: -1282969150737424212
+      Plataforma de cueva morada con enredaderas_12: 1209626112198970085
+      Plataforma de cueva morada con enredaderas_13: -8974495864951639819
+      Plataforma de cueva morada con enredaderas_14: 2730815740270501748
+      Plataforma de cueva morada con enredaderas_15: -8449607685633553274
+      Plataforma de cueva morada con enredaderas_16: -2463024409920998380
+      Plataforma de cueva morada con enredaderas_17: 6721053909423472610
+      Plataforma de cueva morada con enredaderas_18: 2919727051837043714
+      Plataforma de cueva morada con enredaderas_19: 1998582468205602436
+      Plataforma de cueva morada con enredaderas_2: -5547484524113614770
+      Plataforma de cueva morada con enredaderas_20: -3941262707670663441
+      Plataforma de cueva morada con enredaderas_21: -420762149128846870
+      Plataforma de cueva morada con enredaderas_22: 2881498542304693718
+      Plataforma de cueva morada con enredaderas_23: -5509663777039871256
+      Plataforma de cueva morada con enredaderas_24: -5285577675123024743
+      Plataforma de cueva morada con enredaderas_3: 8731112942195424029
+      Plataforma de cueva morada con enredaderas_4: 4637871873078505789
+      Plataforma de cueva morada con enredaderas_5: 7711224572708788407
+      Plataforma de cueva morada con enredaderas_6: 1524066369633635149
+      Plataforma de cueva morada con enredaderas_7: -2546417183024774943
+      Plataforma de cueva morada con enredaderas_8: -3900026306239310635
+      Plataforma de cueva morada con enredaderas_9: 7633109335472382132
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

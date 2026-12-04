@@ -1,41 +1,34 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
 
 public class PortalNivel : MonoBehaviour
 {
-    [Header("Configuración")]
-    [SerializeField] string nombreSiguienteEscena;
-    [SerializeField] GameObject panelNivelCompletado; 
-    [SerializeField] float tiempoDeEspera = 3f; 
-
-    private bool metaAlcanzada = false;
+    [SerializeField] string nombreSiguienteEscena; 
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        
-        if (other.CompareTag("Player") && !metaAlcanzada)
+        if (other.CompareTag("Player"))
         {
-            metaAlcanzada = true; 
-
+            // 1. Le decimos al GameManager que completamos el nivel
+            if (GameManager.Instancia != null)
+            {
+                GameManager.Instancia.CompletarNivel();
+            }
             
-            if (panelNivelCompletado != null)
-                panelNivelCompletado.SetActive(true);
-
-            
+            // 2. Iniciamos la espera y el cambio de escena
             StartCoroutine(EsperarYCambiarNivel());
         }
     }
 
     private System.Collections.IEnumerator EsperarYCambiarNivel()
     {
+        // Pausamos el juego mientras se muestra el panel de "Nivel Completado"
+        Time.timeScale = 0f; 
         
-        Time.timeScale = 0f;
-
-       
-        yield return new WaitForSecondsRealtime(tiempoDeEspera);
-
+        // Esperamos 3 segundos (usando tiempo real, porque el juego estÃ¡ pausado)
+        yield return new WaitForSecondsRealtime(3f); 
         
+        // Quitamos la pausa y cargamos la siguiente escena
         Time.timeScale = 1f;
         SceneManager.LoadScene(nombreSiguienteEscena);
     }
