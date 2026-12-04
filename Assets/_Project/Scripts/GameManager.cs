@@ -18,6 +18,7 @@ public class GameManager : MonoBehaviour
 
     void Awake()
     {
+        // Inicializamos los valores del juego al comenzar el nivel.
         Instancia = this;
         Time.timeScale = 1f;
         Vidas = vidasMax;

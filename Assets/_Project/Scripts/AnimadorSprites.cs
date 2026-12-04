@@ -18,6 +18,7 @@ public class AnimadorSprites : MonoBehaviour
         Vector2 v = cuerpo.linearVelocity;
         Sprite s;
 
+        // Seleccionamos la animación dependiendo del movimiento del personaje.
         if (v.y > 0.5f && salto != null) s = salto;
         else if (v.y < -0.5f && caida != null) s = caida;
         else if (Mathf.Abs(v.x) > 0.1f && correr.Length > 0)

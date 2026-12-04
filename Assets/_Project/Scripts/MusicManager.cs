@@ -15,7 +15,6 @@ public class MusicManager : MonoBehaviour
 
     void Awake()
     {
-        // Si ya existe un MusicManager, lo destruimos
         if (Instancia != null)
         {
             Destroy(gameObject);
@@ -23,6 +22,7 @@ public class MusicManager : MonoBehaviour
         }
 
         Instancia = this;
+<<<<<<< HEAD
         DontDestroyOnLoad(gameObject);
     }
 
@@ -60,5 +60,7 @@ public class MusicManager : MonoBehaviour
                 fuenteMusica.Play();
             }
         }
+=======
+>>>>>>> origin/develop_adrian
     }
 }

@@ -32,4 +32,4 @@ public class PortalNivel : MonoBehaviour
         Time.timeScale = 1f;
         SceneManager.LoadScene(nombreSiguienteEscena);
     }
-}
+}s
