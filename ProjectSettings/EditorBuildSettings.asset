@@ -12,11 +12,11 @@ EditorBuildSettings:
     path: Assets/_Project/Scenes/Scenes/Pieza1_Montejo.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/_Project/Scenes/Pieza2_Montejo.unity
-    guid: 816717818e4387e46ad14dfd097cd5dc
+    path: Assets/_Project/Scenes/Scenes/Pieza2_Montejo.unity
+    guid: 56b47ac8a4b06024da9c248fd314b938
   - enabled: 1
-    path: Assets/_Project/Scenes/Pieza3_Montejo.unity
-    guid: c85d769ae6b964147ae4df147262e7ce
+    path: Assets/_Project/Scenes/Scenes/Pieza3_Montejo.unity
+    guid: ae30b45a513a68d4d81518c73621daff
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

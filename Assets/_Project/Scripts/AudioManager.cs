@@ -10,6 +10,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] AudioClip musicaMenu;
     [SerializeField] AudioClip musicaHuerto;
     [SerializeField] AudioClip musicaCueva;
+    [SerializeField] AudioClip musicaBosque; // NUEVA: Música del Nivel 3
 
     [Header("Efectos de Sonido")]
     [SerializeField] AudioSource fuenteEfectos;
@@ -34,7 +35,6 @@ public class AudioManager : MonoBehaviour
 
     void Start()
     {
-        // Esperamos un frame para asegurarnos de que todo esté inicializado
         SceneManager.sceneLoaded += AlCargarEscena;
         
         // Forzamos la carga de la música del menú al iniciar
@@ -43,14 +43,15 @@ public class AudioManager : MonoBehaviour
 
     void AlCargarEscena(Scene escena, LoadSceneMode modo)
     {
-        // Si por alguna razón la fuente de música no está asignada, no hacemos nada
         if (fuenteMusica == null) return;
 
         AudioClip clipACargar = null;
 
+        // Dependiendo de la escena, elegimos la música
         if (escena.name == "00_MainMenu") clipACargar = musicaMenu;
         else if (escena.name == "Pieza1_Montejo") clipACargar = musicaHuerto;
         else if (escena.name == "Pieza2_Montejo") clipACargar = musicaCueva;
+        else if (escena.name == "Pieza3_Montejo") clipACargar = musicaBosque; // NUEVA: Nivel 3
 
         if (clipACargar != null && fuenteMusica.clip != clipACargar)
         {
@@ -59,6 +60,7 @@ public class AudioManager : MonoBehaviour
         }
     }
 
+    // --- EFECTOS DE SONIDO ---
     public void Salto()      { Tocar(salto); }
     public void Zanahoria()  { Tocar(zanahoria); }
     public void Dorada()     { Tocar(dorada); }
