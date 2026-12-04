@@ -43,7 +43,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        // Si el juego está pausado (Game Over), no dejamos que el jugador se mueva
+        // Si el juego estï¿½ pausado (Game Over), no dejamos que el jugador se mueva
         if (Time.timeScale == 0f) return;
 
         entradaX = mover.ReadValue<Vector2>().x;
@@ -55,7 +55,7 @@ public class PlayerController : MonoBehaviour
             else if (entradaX < -0.01f) visual.flipX = true;
         }
 
-        // DETECTAR CAÍDA
+        // DETECTAR CAï¿½DA
         if (transform.position.y < alturaMuerte)
         {
             RecibirDano();
@@ -64,7 +64,7 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        // Si está pausado, no aplicamos física
+        // Si estï¿½ pausado, no aplicamos fï¿½sica
         if (Time.timeScale == 0f) return;
 
         float vel = correr.IsPressed() ? velocidadCorrer : velocidadCaminar;
@@ -82,34 +82,24 @@ public class PlayerController : MonoBehaviour
         quiereSaltar = false;
     }
 
-    public void RecibirDano()
+        public void RecibirDano()
     {
-        vidasActuales--;
-        Debug.Log("¡Te caíste! Vidas restantes: " + vidasActuales);
-
-        // Apagar el corazón correspondiente
-        if (vidasActuales >= 0 && vidasActuales < corazones.Length)
+        // 1. Le decimos al GameManager que nos quite una vida
+        if (GameManager.Instancia != null)
         {
-            corazones[vidasActuales].gameObject.SetActive(false);
+            GameManager.Instancia.PerderVida(1);
         }
 
-        if (vidasActuales <= 0)
+        // 2. Si el GameManager dice que aÃºn tenemos vidas, volvemos al inicio
+        if (GameManager.Instancia != null && GameManager.Instancia.Vidas > 0)
         {
-            // Mostrar Game Over y pausar el juego
-            if (textoGameOver != null) textoGameOver.SetActive(true);
-
-            cuerpo.linearVelocity = Vector2.zero; // Frenar al conejo
-            Time.timeScale = 0f; // Pausa el tiempo (el juego se detiene)
-        }
-        else
-        {
-            // Volver al inicio
             transform.position = puntoInicio.position;
-            cuerpo.linearVelocity = Vector2.zero;
+            cuerpo.linearVelocity = Vector2.zero; 
         }
+        // Si ya no hay vidas, el HUD se encargarÃ¡ automÃ¡ticamente de mostrar el Game Over
     }
-
-    // Esta función es la que llamará tu botón cuando le den clic
+    // Esta funciï¿½n es la que llamarï¿½ tu botï¿½n cuando le den clic
+    
     public void ReiniciarNivel()
     {
         Time.timeScale = 1f; // Quitamos la pausa antes de recargar la escena
