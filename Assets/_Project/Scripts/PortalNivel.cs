@@ -4,8 +4,8 @@ using UnityEngine.UI;
 
 public class PortalNivel : MonoBehaviour
 {
-    [Header("Configuración")]
-    [SerializeField] string nombreSiguienteEscena;
+    [Header("ConfiguraciÃ³n")]
+    [SerializeField] string nombreSiguienteEscena;      
     [SerializeField] GameObject panelNivelCompletado; 
     [SerializeField] float tiempoDeEspera = 3f; 
 
