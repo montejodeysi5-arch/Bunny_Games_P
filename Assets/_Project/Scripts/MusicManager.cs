@@ -22,7 +22,6 @@ public class MusicManager : MonoBehaviour
         }
 
         Instancia = this;
-<<<<<<< HEAD
         DontDestroyOnLoad(gameObject);
     }
 
@@ -54,13 +53,11 @@ public class MusicManager : MonoBehaviour
         // Si encontramos un clip, lo reproducimos
         if (clipACargar != null)
         {
-            if (fuenteMusica.clip != clipACargar) // Para no reiniciar la música si es la misma
+            if (fuenteMusica.clip != clipACargar)
             {
                 fuenteMusica.clip = clipACargar;
                 fuenteMusica.Play();
             }
         }
-=======
->>>>>>> origin/develop_adrian
     }
 }
