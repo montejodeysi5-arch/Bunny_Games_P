@@ -25,7 +25,6 @@ public class MenuController : MonoBehaviour
     // Función para el botón START
     public void Jugar()
     {
-        // Asegúrate de que el nombre coincida con tu escena del nivel 1
         SceneManager.LoadScene("Pieza1_Montejo"); 
     }
 
@@ -52,7 +51,6 @@ public class MenuController : MonoBehaviour
             AudioListener.volume = 1f; // Prende todo el audio
     }
 
-    // Función para el botón EXIT
     public void SalirJuego()
     {
         Debug.Log("Saliendo del juego...");
