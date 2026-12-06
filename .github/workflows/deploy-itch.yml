@@ -55,8 +55,8 @@ jobs:
         with:
           targetPlatform: WebGL
           buildMethod: BuildScript.BuildWeb
-                 buildsPath: build
-       customParameters: -buildOutput WebGL
+          buildsPath: build
+          customParameters: -buildOutput WebGL
 
       - name: Buscar la carpeta con index.html
         id: carpeta
