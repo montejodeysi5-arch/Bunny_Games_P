@@ -66,5 +66,5 @@ jobs:
           BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
         run: |
           ./butler/butler push "${{ steps.carpeta.outputs.ruta }}" \
-            "${{ vars.ITCH_USER }}/${{ vars.ITCH_GAME }}:html5" \
+            "deysiguadalupe/Bunny_Games:html5" \
             --userversion "1.0.${{ github.run_number }}"
