@@ -1,17 +1,3 @@
-# Compila el juego para Web y lo publica en itch.io
-# Se ejecuta cuando hay un push a Master
-# o a mano desde la pestaña Actions de GitHub (botón "Run workflow").
-#
-# Secretos (Settings > Secrets and variables > Actions > Secrets):
-#   UNITY_LICENSE   contenido completo del archivo Unity_lic.ulf
-#   UNITY_EMAIL     correo de tu cuenta de Unity
-#   UNITY_PASSWORD  contraseña de tu cuenta de Unity
-#   BUTLER_API_KEY  API key de itch.io (itch.io/user/settings/api-keys)
-#
-# Variables (Settings > Secrets and variables > Actions > Variables):
-#   ITCH_USER  tu usuario de itch.io en minúsculas
-#   ITCH_GAME  el nombre del juego en la URL de itch.io, en minúsculas
-
 name: Publicar en itch.io
 
 on:
@@ -55,16 +41,18 @@ jobs:
         with:
           targetPlatform: WebGL
           buildMethod: BuildScript.BuildWeb
-          buildsPath: build
-          customParameters: -buildOutput WebGL
 
       - name: Buscar la carpeta con index.html
         id: carpeta
         run: |
-          INDEX=$(find build -name index.html | head -n 1)
-          if [ -z "$INDEX" ]; then echo "No se encontró index.html"; exit 1; fi
+          INDEX=$(find . -name index.html | head -n 1)
+          if [ -z "$INDEX" ]; then 
+            echo "No se encontró index.html"; 
+            ls -R
+            exit 1; 
+          fi
           echo "ruta=$(dirname "$INDEX")" >> "$GITHUB_OUTPUT"
-          echo "Build en: $(dirname "$INDEX")"
+          echo "Build encontrado en: $(dirname "$INDEX")"
 
       - name: Instalar butler (herramienta oficial de itch.io)
         run: |
