@@ -45,10 +45,10 @@ jobs:
       - name: Buscar la carpeta con index.html
         id: carpeta
         run: |
-          INDEX=$(find . -name index.html | head -n 1)
+          INDEX=$(find build -name index.html | head -n 1)
           if [ -z "$INDEX" ]; then 
-            echo "No se encontró index.html"; 
-            ls -R
+            echo "No se encontró index.html en la carpeta build"
+            ls -R build
             exit 1; 
           fi
           echo "ruta=$(dirname "$INDEX")" >> "$GITHUB_OUTPUT"
