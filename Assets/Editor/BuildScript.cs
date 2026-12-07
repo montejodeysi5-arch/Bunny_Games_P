@@ -1,20 +1,28 @@
 using UnityEditor;
 using UnityEngine;
 using UnityEditor.Build.Reporting;
+using System.Collections.Generic;
+using System.Linq;
 
 public class BuildScript
 {
     public static void BuildWeb()
     {
-        // Usamos la ruta real de tu escena de menú principal
-        string[] scenes = { "Assets/_Project/Scenes/00_MainMenu.unity" }; 
-        
-        // Guardamos en "build/WebGL" tal como lo pide GitHub
-        BuildReport report = BuildPipeline.BuildPlayer(scenes, "build/WebGL", BuildTarget.WebGL, BuildOptions.None);
+        // 1. Obtener automáticamente TODAS las escenas que están en el Build Settings
+        string[] scenes = EditorBuildSettings.scenes
+            .Where(scene => scene.enabled)
+            .Select(scene => scene.path)
+            .ToArray();
+
+        // 2. Ruta de salida
+        string buildPath = "build/WebGL";
+
+        // 3. Compilar
+        BuildReport report = BuildPipeline.BuildPlayer(scenes, buildPath, BuildTarget.WebGL, BuildOptions.None);
         
         if (report.summary.result == BuildResult.Succeeded)
         {
-            Debug.Log("¡Compilación WebGL exitosa!");
+            Debug.Log($"¡Compilación WebGL exitosa con {scenes.Length} escenas incluidas!");
         }
         else
         {
