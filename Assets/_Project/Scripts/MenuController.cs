@@ -25,7 +25,9 @@ public class MenuController : MonoBehaviour
     // Función para el botón START
     public void Jugar()
     {
-        SceneManager.LoadScene("Pieza1_Montejo"); 
+        // Usamos el índice 1 de la lista de escenas en Build Settings.
+        // En tu captura, "Pieza1_Montejo" tiene el índice 1.
+        SceneManager.LoadScene(1); 
     }
 
     // Función para abrir el panel de opciones
